@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+*.log
+*.zip
+omega-benchmark*.json
+omega-benchmark*.csv
+__pycache__/
